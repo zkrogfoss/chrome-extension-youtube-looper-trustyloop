@@ -1,5 +1,6 @@
 {
   "manifest_version": 3,
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3H89wIMFsrdo707CSSEEgO4QwCwDtI4pSAYdGpR+hConywS4vY4amtpOwwrqh/w+wek+ioVvI57r2XoU5wn3v6ld0EW1WA4262oa96NeyPmrMgTSuWtyrtNyjCNCNkhMgLdf4tKoZhaZrR2waifmcJqghdvj2NQC4t/eBQSzbp1pUdRlRkQkl9T7klVxq3yyNU8UlrI2jnXniJl8Vlv83FKIeLA0x3zMSak+aAy+IF2XV0Jx4TFS0ioSUZBcevmjqdBqApuHPwfOGYEFWC0hkfpjoxQfOYv/m2XjPRVYrZAm6aSVdvp6mhrjaaOlCQcKq+CY9KTUEVxASgwxMq1DpQIDAQAB",
   "name": "TrustyLoop for YouTube",
   "version": "1.3.0",
   "description": "Loop a YouTube video, or just the part between A and B. From the toolbar or right under the video.",
